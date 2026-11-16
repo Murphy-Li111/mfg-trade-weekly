@@ -177,20 +177,14 @@ h1.nameplate .team{
 }
 .lede-body{column-count:3;column-gap:30px;column-rule:1px solid var(--rule-2)}
 .lede-body p{margin:0 0 12px;font-size:14.5px;line-height:1.72;color:var(--ink-2);text-align:justify}
-.lede-body .dropcap::first-letter{
-  float:left;font-size:58px;line-height:.78;font-weight:700;color:var(--red);
-  padding:8px 10px 0 0;font-family:var(--serif);
-}
+/* 2026-11-16 用户要求取消首字下沉：全站首字按正文正常字号、字体、颜色，不放大、不标红。 */
 @media(max-width:980px){.lede-body{column-count:1}}
 
 /* ---------- 导语：文字在左 / 图表在右 ---------- */
 .lede-cols{display:grid;grid-template-columns:1.02fr 0.98fr;gap:34px;align-items:start}
 @media(max-width:980px){.lede-cols{grid-template-columns:1fr;gap:26px}}
 .lede-txt p{margin:0 0 12px;font-size:14.5px;line-height:1.72;color:var(--ink-2);text-align:justify}
-.lede-txt .dropcap::first-letter{
-  float:left;font-size:52px;line-height:.8;font-weight:700;color:var(--red);
-  padding:7px 9px 0 0;font-family:var(--serif);
-}
+/* 2026-11-16 取消首字下沉（导语两栏版）。 */
 .lede-txt .kicker{
   font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;
   color:var(--red);font-weight:700;margin:14px 0 8px;display:block;
@@ -284,11 +278,7 @@ figure{margin:0}
   border-top:1px solid var(--rule);padding-top:16px;
 }
 .comment p{margin:0 0 11px;font-size:14px;line-height:1.74;color:var(--ink-2);text-align:justify}
-/* 各段正文统一首字下沉：评论栏首段、融资融券左栏文字说明 */
-.comment p:first-child::first-letter,
-.mgrow .mgtext::first-letter{
-  float:left;font-size:44px;line-height:.8;font-weight:700;color:var(--red);padding:6px 8px 0 0;
-}
+/* 2026-11-16 取消首字下沉：评论栏首段与融资融券左栏说明的首字与正文完全一致。 */
 .comment .pull{
   break-inside:avoid;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
   padding:10px 0;margin:4px 0 14px;font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink);
@@ -492,8 +482,6 @@ figure{margin:0}
   .part-no{margin-top:6px}
   .stat{padding:12px 14px}
   .stat .v{font-size:23px}
-  .comment p:first-child::first-letter,
-  .mgrow .mgtext::first-letter{font-size:36px}
   .notes{grid-template-columns:1fr}
   .board{padding:24px 16px 26px}
   .board-lead{font-size:16px;margin-bottom:18px}
